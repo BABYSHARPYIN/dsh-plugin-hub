@@ -1,0 +1,56 @@
+{
+  "name": "dsh-plugin-market-shots",
+  "version": "1.5.0",
+  "private": true,
+  "type": "module",
+  "description": "PLUGIN HUB — 为 Harness 发现好工具。Apple-inspired community plugin discovery with responsive preview cards, search, installation and update management.",
+  "license": "MIT",
+  "author": "BABYSHARPYIN",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BABYSHARPYIN/dsh-plugin-hub.git"
+  },
+  "homepage": "https://github.com/BABYSHARPYIN/dsh-plugin-hub#readme",
+  "bugs": "https://github.com/BABYSHARPYIN/dsh-plugin-hub/issues",
+  "scripts": {
+    "check": "node --check index.js && node --check market-core.mjs && node --check client/client.js",
+    "test": "node --test tools/test-plugin-hub.mjs tools/test-infinite-scroll.mjs"
+  },
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "market-core.mjs",
+    "client",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs/DETAIL.md",
+    "tools/test-plugin-hub.mjs",
+    "tools/test-infinite-scroll.mjs",
+    "tools/test-image-fetch.mjs",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "engines": {
+    "dsh": ">=0.1.5-rc.1 <0.3.0 || ^0.3.0-rc.1",
+    "node": ">=22.19"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "PLUGIN HUB",
+    "description": "在左侧栏浏览 community DSH 插件目录，卡片直接显示插件自己的截图，点击可看大图，并支持按分类、Star、下载量和收录时间筛选与一键安装。",
+    "detail": "docs/DETAIL.md"
+  }
+}

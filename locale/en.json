@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "PLUGIN HUB",
+    "description": "Browse the community DSH plugin catalog from the sidebar, with each plugin's own screenshots on its card, a click-to-zoom viewer, category, star, download and date filters, and one-click install.",
+    "detail": "docs/DETAIL.md"
+  }
+}

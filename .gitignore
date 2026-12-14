@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+*.tgz
+*.log
+.env
+.env.*
+!.env.example
+# Local development history, not part of the public project.
+/docs/superpowers/
+/docs/PLUGIN-HUB-DESIGN.md
+/docs/PLUGIN-HUB-VERIFICATION.md
+/tools/test-client-render.mjs
