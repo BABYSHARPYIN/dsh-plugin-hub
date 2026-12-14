@@ -32,6 +32,7 @@
     "cordis.patch.yml",
     "locale/*.json",
     "docs/DETAIL.md",
+    "docs/images/plugin-hub-overview.webp",
     "tools/test-plugin-hub.mjs",
     "tools/test-infinite-scroll.mjs",
     "tools/test-image-fetch.mjs",
