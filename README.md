@@ -2,6 +2,12 @@
 
 为 Harness 发现好工具。左侧栏浏览 [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) 社区目录，搜索、安装与管理插件。
 
+## 产品截图
+
+![PLUGIN HUB 实际界面：搜索、分类筛选、安装状态与紧凑插件卡片](docs/images/plugin-hub-overview.webp)
+
+*DSH 0.3.0-rc.1 中的真实运行截图，拍摄于 2026-12-14；仅裁去私人会话侧栏，未合成界面。目录内容和数量会随更新变化，图中第三方插件不代表本项目背书。*
+
 ## 功能
 
 - Apple / App Store 启发的留白、大标题、分段范围选择与圆角卡片网格；不使用 Apple 商标或外部字体。
